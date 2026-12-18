@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Global Instruction",
+    "description": "Instruksi global untuk seluruh profil, diletakkan paling atas di atas semua instruksi lain, bisa diedit langsung dari halaman plugin dan oleh agent. Dilewati total di Strict Mode.",
+    "detail": "docs/DETAIL.md"
+  }
+}

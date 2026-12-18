@@ -1,0 +1,3 @@
+- insert:
+    - id: global-instruction
+      name: '@local/dsh-global-instruction'

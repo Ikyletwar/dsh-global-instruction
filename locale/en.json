@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Global Instruction",
+    "description": "Profile-global instruction placed at the very top of the prompt, editable live from the plugin page and by the agent. Skipped in Strict Mode.",
+    "detail": "docs/DETAIL.md"
+  }
+}
